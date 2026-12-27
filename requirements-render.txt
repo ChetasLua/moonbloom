@@ -1,0 +1,4 @@
+# 8-bit PNG rendering of saved ellipse scenes, including the self-running ZIP.
+numpy>=1.24
+numba>=0.60
+Pillow>=10
